@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercado de Plantas Tenango</title>
+  <meta name="claude:search" content="Página web demo de un mercado de plantas: inicio, historia, ubicación y horarios, catálogo filtrable de plantas, viveros, consejos de cuidado, galería y formulario de contacto. Diseño verde y terracota, estilo sitio informativo local.">
+  <meta name="description" content="Sitio informativo del Mercado de Plantas Tenango: ubicación, horarios, plantas, viveros y consejos de cuidado.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#inicio" class="logo">🌿 Mercado de Plantas <span>Tenango</span></a>
+      <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#historia">Historia</a>
+        <a href="#visita">Ubicación y horarios</a>
+        <a href="#plantas">Plantas</a>
+        <a href="#viveros">Viveros</a>
+        <a href="#consejos">Consejos</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto" class="nav__cta">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- INICIO -->
+    <section id="inicio" class="hero">
+      <div class="container hero__inner">
+        <p class="eyebrow">Productores y viveristas de la región</p>
+        <h1>Un mercado lleno de vida, color y tradición</h1>
+        <p class="hero__lead">Plantas de ornato, frutales, suculentas, cactáceas, medicinales y todo para tu jardín, directo de quienes las cultivan.</p>
+        <div class="hero__actions">
+          <a href="#visita" class="btn btn--primary">Cómo llegar</a>
+          <a href="#plantas" class="btn btn--ghost">Ver plantas</a>
+        </div>
+        <ul class="stats">
+          <li><strong>+80</strong><span>puestos</span></li>
+          <li><strong>+500</strong><span>variedades</span></li>
+          <li><strong>7</strong><span>días a la semana</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section id="historia" class="section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Nuestra historia</p>
+          <h2>¿Qué es el Mercado de Plantas?</h2>
+          <p>El Mercado de Plantas de Tenango reúne a familias productoras que por generaciones han cultivado plantas y flores en la región. Lo que empezó como unos cuantos puestos los fines de semana se convirtió en un punto de encuentro para jardineros, paisajistas, comerciantes y visitantes.</p>
+          <p>Aquí encuentras plantas a precio de productor, asesoría de quienes las cultivan y la oportunidad de apoyar la economía local.</p>
+        </div>
+        <ol class="timeline">
+          <li><span>Inicios</span>Primeros productores venden en la plaza los fines de semana.</li>
+          <li><span>Crecimiento</span>Se suman viveros de comunidades vecinas y se amplían los días de venta.</li>
+          <li><span>Hoy</span>Un mercado reconocido en la región, con decenas de puestos y cientos de variedades.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UBICACIÓN Y HORARIOS -->
+    <section id="visita" class="section section--tint">
+      <div class="container">
+        <p class="eyebrow">Planea tu visita</p>
+        <h2>Ubicación, cómo llegar y horarios</h2>
+        <div class="visit">
+          <div class="map">
+            <iframe title="Mapa del Mercado de Plantas Tenango" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://maps.google.com/maps?q=Mercado%20de%20Plantas%20Tenango&z=14&output=embed"></iframe>
+          </div>
+          <div class="visit__info">
+            <div class="card">
+              <h3>📍 Dirección</h3>
+              <p>Calle por confirmar s/n, Centro, Tenango.<br><small>(Dato de ejemplo: actualízalo con la dirección real.)</small></p>
+            </div>
+            <div class="card">
+              <h3>🕗 Horarios</h3>
+              <table class="hours">
+                <tr><td>Lunes a viernes</td><td>8:00 – 18:00</td></tr>
+                <tr><td>Sábado</td><td>7:00 – 19:00</td></tr>
+                <tr><td>Domingo</td><td>7:00 – 17:00</td></tr>
+              </table>
+            </div>
+            <div class="card">
+              <h3>🚗 Cómo llegar</h3>
+              <ul class="ticks">
+                <li><b>Auto:</b> estacionamiento cerca de la entrada principal.</li>
+                <li><b>Transporte público:</b> rutas con parada en el centro de Tenango.</li>
+                <li><b>Tip:</b> llega temprano el fin de semana para encontrar más variedad.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANTAS -->
+    <section id="plantas" class="section">
+      <div class="container">
+        <p class="eyebrow">Qué encontrarás</p>
+        <h2>Plantas y productos</h2>
+        <div class="filters" role="tablist">
+          <button class="chip is-active" data-filter="todas">Todas</button>
+          <button class="chip" data-filter="interior">Interior</button>
+          <button class="chip" data-filter="exterior">Exterior</button>
+          <button class="chip" data-filter="jardin">Jardinería</button>
+        </div>
+        <div class="grid grid--cards" id="catalogo">
+          <article class="product" data-cat="exterior"><div class="product__icon">🌺</div><h3>Ornato y flor</h3><p>Bugambilias, rosales, geranios, azaleas y flor de temporada.</p></article>
+          <article class="product" data-cat="exterior"><div class="product__icon">🍋</div><h3>Frutales</h3><p>Limón, aguacate, durazno, higo y cítricos injertados.</p></article>
+          <article class="product" data-cat="interior"><div class="product__icon">🪴</div><h3>Suculentas</h3><p>Echeverias, sedum, crasulas y arreglos en macetas pequeñas.</p></article>
+          <article class="product" data-cat="exterior"><div class="product__icon">🌵</div><h3>Cactáceas</h3><p>Biznagas, nopales ornamentales, órganos y cactus de colección.</p></article>
+          <article class="product" data-cat="interior"><div class="product__icon">🌱</div><h3>Medicinales y aromáticas</h3><p>Sábila, ruda, romero, hierbabuena, lavanda y manzanilla.</p></article>
+          <article class="product" data-cat="interior"><div class="product__icon">🍃</div><h3>Plantas de interior</h3><p>Helechos, potus, monsteras, sansevierias y palmas.</p></article>
+          <article class="product" data-cat="jardin"><div class="product__icon">🏺</div><h3>Macetas</h3><p>Barro, talavera, plástico y fibra de vidrio en todos los tamaños.</p></article>
+          <article class="product" data-cat="jardin"><div class="product__icon">🧺</div><h3>Tierra y abonos</h3><p>Tierra de hoja, composta, fertilizantes y sustratos especiales.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIVEROS -->
+    <section id="viveros" class="section section--tint">
+      <div class="container">
+        <p class="eyebrow">Quiénes lo hacen posible</p>
+        <h2>Viveros y productores</h2>
+        <p class="muted">Nombres de ejemplo: reemplázalos con los viveros participantes.</p>
+        <div class="grid grid--3">
+          <div class="vendor"><div class="avatar">VF</div><div><h3>Vivero La Flor</h3><p>Ornato y flor de temporada · Pasillo A</p></div></div>
+          <div class="vendor"><div class="avatar">EV</div><div><h3>El Verde Tenango</h3><p>Frutales e injertos · Pasillo B</p></div></div>
+          <div class="vendor"><div class="avatar">SC</div><div><h3>Suculentas Cielo</h3><p>Suculentas y cactáceas · Pasillo C</p></div></div>
+          <div class="vendor"><div class="avatar">HM</div><div><h3>Hierbas Doña María</h3><p>Medicinales y aromáticas · Pasillo A</p></div></div>
+          <div class="vendor"><div class="avatar">BT</div><div><h3>Barro y Talavera</h3><p>Macetas y decoración · Pasillo D</p></div></div>
+          <div class="vendor"><div class="avatar">TV</div><div><h3>Tierra Viva</h3><p>Sustratos y abonos · Pasillo D</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONSEJOS -->
+    <section id="consejos" class="section">
+      <div class="container">
+        <p class="eyebrow">Para que tus plantas vivan más</p>
+        <h2>Consejos de cuidado</h2>
+        <div class="accordion">
+          <details open><summary>💧 Riego</summary><p>Riega cuando los primeros 2–3 cm de tierra estén secos. Las suculentas y cactus necesitan mucho menos agua; en invierno, reduce el riego a la mitad.</p></details>
+          <details><summary>☀️ Luz</summary><p>Las plantas de interior prefieren luz indirecta brillante. Las de flor y los frutales necesitan al menos 5–6 horas de sol directo al día.</p></details>
+          <details><summary>🪴 Trasplante</summary><p>Cambia a una maceta 2–4 cm más grande cuando las raíces salgan por el drenaje. Hazlo en primavera y riega bien después.</p></details>
+          <details><summary>🌿 Abono</summary><p>Abona cada 3–4 semanas en temporada de crecimiento (primavera y verano) con composta o fertilizante diluido.</p></details>
+          <details><summary>🐛 Plagas</summary><p>Revisa el envés de las hojas. Una mezcla de agua con jabón neutro ayuda contra pulgón y cochinilla. Pregunta a los productores por remedios naturales.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="galeria" class="section section--tint">
+      <div class="container">
+        <p class="eyebrow">Un paseo por el mercado</p>
+        <h2>Galería</h2>
+        <p class="muted">Espacios para fotos reales del mercado.</p>
+        <div class="gallery">
+          <figure class="g g1"><span>🌸</span><figcaption>Pasillo de flores</figcaption></figure>
+          <figure class="g g2"><span>🌵</span><figcaption>Cactáceas</figcaption></figure>
+          <figure class="g g3"><span>🪴</span><figcaption>Suculentas</figcaption></figure>
+          <figure class="g g4"><span>🍊</span><figcaption>Frutales</figcaption></figure>
+          <figure class="g g5"><span>🏺</span><figcaption>Macetas de barro</figcaption></figure>
+          <figure class="g g6"><span>🌿</span><figcaption>Aromáticas</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container split">
+        <div>
+          <p class="eyebrow">Escríbenos</p>
+          <h2>Contacto y redes sociales</h2>
+          <ul class="contact">
+            <li>📞 <a href="tel:+520000000000">(000) 000 0000</a></li>
+            <li>💬 <a href="#">WhatsApp</a></li>
+            <li>✉️ <a href="#">contacto@ejemplo.com</a></li>
+          </ul>
+          <div class="social">
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="TikTok">TikTok</a>
+          </div>
+          <p class="muted">Datos de contacto de ejemplo.</p>
+        </div>
+        <form class="form" id="contact-form">
+          <label>Nombre<input type="text" name="nombre" required></label>
+          <label>Correo o teléfono<input type="text" name="contacto" required></label>
+          <label>Mensaje<textarea name="mensaje" rows="4" required></textarea></label>
+          <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          <p class="form__note" id="form-note" hidden>¡Gracias! Este es un demo: el mensaje no se envía todavía.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>🌿 Mercado de Plantas Tenango · © <span id="year"></span></p>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
